@@ -120,7 +120,7 @@ git log
 Versión resumida:
 
 ```Shell
-git log --oneline
+git log --oneline --graph 
 ```
 
 ---
@@ -221,7 +221,7 @@ git status
 Cambiar de rama:
 
 ```Shell
-git switch desarrollo
+git checkout desarrollo
 ```
 
 Renombrar la rama:
